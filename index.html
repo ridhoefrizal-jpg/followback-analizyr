@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Followback Analyzer</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><h1>Followback Analyzer</h1><p>Data diproses di perangkat ini.</p></header>
+<div id="error-box" role="alert" hidden></div>
+<noscript>Aktifkan JavaScript untuk memakai aplikasi ini.</noscript>
+<nav aria-label="Menu utama">
+  <a href="#import">Impor</a><a href="#dashboard">Dashboard</a><a href="#lists">Daftar</a><a href="#history">Riwayat</a>
+</nav>
+<main>
+  <section id="view-import"><h2>Impor data</h2><p>Upload ZIP atau JSON tersedia di Phase 2.</p></section>
+  <section id="view-dashboard" hidden><h2>Dashboard</h2><p>Belum ada hasil. Statistik tersedia di Phase 4.</p></section>
+  <section id="view-lists" hidden><h2>Daftar akun</h2><p>Not following back, fans, dan mutual tersedia setelah Phase 3.</p></section>
+  <section id="view-history" hidden><h2>Riwayat</h2><p>Riwayat lokal tersedia di Phase 5.</p></section>
+</main>
+<script src="js/errors.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
