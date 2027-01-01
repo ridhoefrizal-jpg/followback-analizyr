@@ -118,7 +118,8 @@
       button('Hapus semua riwayat', view, async (el) => {
         if (!armed) { armed = true; el.textContent = 'Ketuk lagi untuk menghapus permanen'; return; }
         await run('readwrite', (s) => s.clear());
-        await render();
+        location.hash = 'import';
+        location.reload();
       });
     } catch (e) {
       AppError.show('F5-001', e && e.message);
