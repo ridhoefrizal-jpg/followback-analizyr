@@ -18,6 +18,20 @@
 <main>
   <section id="view-import">
     <h2>Impor data</h2>
+    <details>
+      <summary>Cara mengambil file dari Instagram</summary>
+      <ol>
+        <li>Buka profil Instagram, tekan ☰ di kanan atas.</li>
+        <li>Di kolom pencarian, ketik <b>unduh</b>, lalu pilih <b>Unduh informasi Anda</b>.</li>
+        <li>Tekan <b>Buat ekspor</b>, pilih akun, lalu <b>Ekspor ke perangkat</b>.</li>
+        <li><b>Sesuaikan informasi</b>: centang hanya <b>Followers dan following</b>.</li>
+        <li><b>Rentang tanggal</b>: pilih <b>Semua waktu</b>.</li>
+        <li><b>Format</b>: pilih <b>JSON</b>, bukan HTML.</li>
+        <li>Tekan <b>Mulai ekspor</b>. Tunggu sampai tombol <b>Unduh</b> muncul, lalu unduh file ZIP.</li>
+        <li>Kembali ke sini, tekan <b>Pilih File</b>, pilih ZIP tanpa diekstrak, lalu <b>Proses data</b>.</li>
+      </ol>
+      <p>Aplikasi ini tidak pernah meminta password Instagram. File diproses di HP Anda dan tidak diunggah ke server. Menu Instagram bisa sedikit berbeda tergantung versi aplikasi.</p>
+    </details>
     <label for="files">ZIP, atau followers_1.json dan following.json sekaligus</label>
     <input id="files" type="file" accept=".zip,.json" multiple>
     <label for="m-followers">Followers manual (opsional)</label>
@@ -26,6 +40,7 @@
     <textarea id="m-following" rows="3" autocapitalize="off"></textarea>
     <button id="process" type="button">Proses data</button>
     <p id="import-status" role="status"></p>
+     <p>Angka bisa sedikit berbeda dari profil: data diambil saat ekspor , dan akun nonaktif atau terhapus bisa masih tercatat.</p>
   </section>
   <section id="view-dashboard" hidden><h2>Dashboard</h2><p>Belum ada hasil. Statistik tersedia di Phase 4.</p></section>
   <section id="view-lists" hidden><h2>Daftar akun</h2><p>Not following back, fans, dan mutual tersedia setelah Phase 3.</p></section>
